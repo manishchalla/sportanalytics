@@ -1,0 +1,2 @@
+pip install pandas psycopg2-binary tqdm numpy
+pip install python-dotenv

@@ -1,0 +1,22 @@
+# Raw Data
+cricsheet_ipl/
+*.json
+*.zip
+
+# Generated Outputs
+output/
+*.csv
+
+# Python Cache & Virtual Environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+*.sql
+*.env
